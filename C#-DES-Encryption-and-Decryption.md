@@ -1,0 +1,2 @@
+Sometimes developers have a need to verify Unix family passwords on Windows-based systems. This presents an issue, in that .NET crypto libraries like CryptSharp&copy; do not support a subset of the salts that Unix does. They flat out fail to encrypt or they throw an invalid salt exception. So this library is intended to expand the existing .NET crypto libraries so they all the salts that are acceptable to Unix are also acceptable to your .NET Windows application. 
+
